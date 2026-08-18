@@ -1,6 +1,6 @@
 {
   "day": 0,
-  "base": "15739c5",
+  "base": "8069f03",
   "goal": "Day0: 建立一个最小可用的视频学习 Agent。用户粘贴 B站/YouTube 视频链接，系统自动提取字幕，调用 LLM 生成经验卡片，通过本地网页浏览卡片库。三条车道并行：A 字幕提取（B站+YT三层回退）、B 经验卡片生成+存储（LLM+JSON索引）、C 网页+CLI（FastAPI+Jinja2模板+CLI界面）。目标：Day0 结束前跑通一条完整链路（process URL → card → web view）。",
   "decisions": {
     "tech-stack": "Python 3.10+ / FastAPI + Uvicorn / Pydantic v2 / Jinja2 templates / vanilla JS (no React/Vue). 设计原则: 本地工具, 够轻, 不做用户系统/多租户/云部署/向量数据库。",
