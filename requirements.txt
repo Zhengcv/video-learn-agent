@@ -1,0 +1,28 @@
+# ── video-learn-agent · Python 3.10+ ─────────────────────────────────────────
+# Designer-scaffolded contract. Lanes install from this file, do NOT edit it
+# (add a comment here only via day-go merge review).
+# Version ranges are conservative upper bounds; executors pin exact versions in
+# requirements.lock on install.
+
+# Web / API
+fastapi>=0.110,<0.116
+uvicorn[standard]>=0.29
+pydantic>=2.6,<2.9
+python-dotenv>=1.0
+
+# LLM calls (Claude / GPT). HTTPX doubles as FastAPI TestClient transport.
+httpx>=0.27,<0.29
+
+# Transcript extractors
+bilibili-api-python>=16.0        # Nemo2011/bilibili-api (WBI signed subtitles). If install fails at
+                                 # this name, `pip index versions bilibili-api` and use that name.
+yt-dlp>=2024.1.0                 # fallback subtitle layer (also for Bilibili/YouTube)
+youtube-transcript-api>=0.6.1    # YouTube subtitles, no API key
+
+# Tests
+pytest>=8.0
+
+# ── Optional ASR fallback (NOT installed by default) ─────────────────────────
+# Layer-3 Whisper is disabled unless VLA_ALLOW_WHISPER=1 AND `whisper` imports.
+# Install manually only when needed (heavy, needs ffmpeg):
+#   pip install openai-whisper

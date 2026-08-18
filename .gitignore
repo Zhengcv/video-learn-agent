@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Env & secrets
+.env
+
+# Runtime card library / cache data (gitignored; local-only knowledge base)
+experience-cards/
+cache/
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
