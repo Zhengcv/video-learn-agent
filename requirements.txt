@@ -9,6 +9,8 @@ fastapi>=0.110,<0.116
 uvicorn[standard]>=0.29
 pydantic>=2.6,<2.9
 python-dotenv>=1.0
+jinja2>=3.1            # server-side HTML templates (web UI)
+python-multipart>=0.0.9   # FastAPI Form() parsing (POST /api/process, /api/paste)
 
 # LLM calls (Claude / GPT). HTTPX doubles as FastAPI TestClient transport.
 httpx>=0.27,<0.29
